@@ -1,8 +1,8 @@
 # CAPTCHA Solving & Verification Tool
 
-Technology Brainz, Assignment 01. A standalone tool that recognises CAPTCHA challenge types, solves synthetic text and math CAPTCHAs using a custom trained model, verifies provider tokens server-side using the providers' official test keys, and reports accuracy, latency and cost through an API and a dashboard.
+A standalone tool that recognises CAPTCHA challenge types, solves synthetic text and math CAPTCHAs using a custom trained model, verifies provider tokens server-side using the providers' official test keys, and reports accuracy, latency and cost through an API and a dashboard.
 
-> **Scope (assignment sections 1 and 7).** Everything is exercised on synthetic CAPTCHAs, local demo pages and the providers' official test keys. Contact-form automation, bulk submission and solving CAPTCHAs on third-party sites are **not** built. The supplied 200-site CSV is used as a labelled recognition benchmark by a **read-only** scan: one plain GET per contact page plus that site's `robots.txt` (obeyed), static HTML analysis, nothing filled, submitted, solved or requested.
+> Everything is exercised on synthetic CAPTCHAs, local demo pages and the providers' official test keys. Contact-form automation, bulk submission and solving CAPTCHAs on third-party sites are **not** built. The supplied 200-site CSV is used as a labelled recognition benchmark by a **read-only** scan: one plain GET per contact page plus that site's `robots.txt` (obeyed), static HTML analysis, nothing filled, submitted, solved or requested.
 
 ## Results at a glance
 
@@ -171,7 +171,7 @@ docs/         documentation
 
 Accuracy figures describe the synthetic generator used here; other CAPTCHA styles are untested. The solver's confidence does not flag its own mistakes, and a normal-looking rotated or mirrored image can be accepted with wrong text. The site scan sees only static HTML and most pages refused automated clients, so its accuracy describes the cooperative minority. The vision solver is unverified live. Rate limits and budgets are in-process (single-process by design). Full list: `docs/architecture.md`.
 
-## Assignment deliverables
+## Deliverables
 
 | Deliverable | Where |
 |---|---|
